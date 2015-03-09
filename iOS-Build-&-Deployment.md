@@ -24,4 +24,4 @@ After setting up your iOS development environment, you can now deploy the MEMENT
 The second half of this <a href="http://www.pubnub.com/blog/converting-your-javascript-app-to-an-ios-app-w-phonegap/">blog post</a> helps with:
 
 * Building a native iOS application through Apache Cordova
-* Deploying the application to iOS
+* Deploying the application to iOS through Xcode
