@@ -21,6 +21,20 @@ This <a href="http://blogs.telerik.com/appbuilder/posts/13-10-23/how-to-create-a
 
 After setting up your iOS development environment, you can now deploy the MEMENTOS application to iOS.
 
+From within the root directory:
+
+```sh
+npm install
+bower install
+```
+
+From within the client directory:
+
+```sh
+ionic add platform ios
+ionic build ios
+```
+
 The second half of this <a href="http://www.pubnub.com/blog/converting-your-javascript-app-to-an-ios-app-w-phonegap/">blog post</a> helps with:
 
 * Building a native iOS application through Apache Cordova
