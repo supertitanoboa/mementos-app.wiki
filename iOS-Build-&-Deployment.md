@@ -1,6 +1,6 @@
-MEMENTOS utilizes the <a href="http://ionicframework.com/">Ionic framework</a> & <a href="http://cordova.apache.org/">Apache Cordova</a> to build a native iOS application using Javascript, HTML, and CSS.
+Mementos utilizes the <a href="http://ionicframework.com/">Ionic framework</a> & <a href="http://cordova.apache.org/">Apache Cordova</a> to build a native iOS application using Javascript, HTML, and CSS.
 
-This wiki details the steps necessary to setup your environment to build and deploy the MEMENTOS application to iOS.
+This wiki details the steps necessary to setup your environment to build and deploy the Mementos application to iOS.
 
 ## iOS Developer Program Setup
 
@@ -21,6 +21,8 @@ This <a href="http://blogs.telerik.com/appbuilder/posts/13-10-23/how-to-create-a
 
 After setting up your iOS development environment, you can now deploy the MEMENTOS application to iOS.
 
+First you need to compile the Javascript, HTML, and CSS into native iOS application code.
+
 From within the root directory:
 
 ```sh
@@ -35,7 +37,6 @@ ionic add platform ios
 ionic build ios
 ```
 
-The second half of this <a href="http://www.pubnub.com/blog/converting-your-javascript-app-to-an-ios-app-w-phonegap/">blog post</a> helps with:
+After these tasks have been performed, the second half of this <a href="http://www.pubnub.com/blog/converting-your-javascript-app-to-an-ios-app-w-phonegap/">blog post</a> helps with:
 
-* Building a native iOS application through Apache Cordova
 * Deploying the application to iOS through Xcode
