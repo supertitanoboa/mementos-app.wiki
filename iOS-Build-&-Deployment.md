@@ -4,7 +4,7 @@ This wiki details the steps necessary to setup your environment to build and dep
 
 ## iOS Developer Program Setup
 
-The following blog posts provide step-by-step tutorials on how to set up an iOS development environment.  You will need to be enrolled in the <a href="https://developer.apple.com/programs/ios/">iOS Developer Program</a> in order to build the MEMENTOS iOS application.
+The following blog posts provide step-by-step tutorials on how to set up an iOS development environment.  You will need to be enrolled in the <a href="https://developer.apple.com/programs/ios/">iOS Developer Program</a> in order to build the Mementos iOS application.
 
 The first half of this <a href="http://www.pubnub.com/blog/converting-your-javascript-app-to-an-ios-app-w-phonegap/">blog post</a> helps with:
 
