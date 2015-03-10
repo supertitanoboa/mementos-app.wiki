@@ -19,7 +19,7 @@ This <a href="http://blogs.telerik.com/appbuilder/posts/13-10-23/how-to-create-a
 
 ## Building and Deploying to iOS:
 
-After setting up your iOS development environment, you can now deploy the MEMENTOS application to iOS.
+After setting up your iOS development environment, you can now deploy the Mementos application to iOS.
 
 First you need to compile the Javascript, HTML, and CSS into native iOS application code.
 
