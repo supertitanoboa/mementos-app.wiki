@@ -34,6 +34,7 @@ From within the client directory:
 
 ```sh
 ionic add platform ios
+cordova platform add ios
 ionic build ios
 ```
 
